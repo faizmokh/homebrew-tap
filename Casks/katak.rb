@@ -1,6 +1,6 @@
 cask "katak" do
-  version "0.1.0"
-  sha256 "48f9c9e80ac19dab9331d4c3a74e962024ea4e0a6ef763a6ae79ed31af00296d"
+  version "0.2.0"
+  sha256 "17373b2cacd01c5aec4ee06b5133c37e917e2910ccec3c757e5c42f51195e138"
 
   url "https://github.com/faizmokh/katak/releases/download/v#{version}/Katak-#{version}.zip"
   name "Katak"
