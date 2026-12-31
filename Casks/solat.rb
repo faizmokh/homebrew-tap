@@ -1,6 +1,6 @@
 cask "solat" do
-  version "0.1.0"
-  sha256 "3abb436470d97dbe8b91a0b4b7685cbb922888e8619f315f65a1520e77fc08be"
+  version "0.2.0"
+  sha256 "60c5247c4eb4a4b8a5f7b2f9429611c16d2367042b051b3207a5dafbbf204708"
 
   url "https://github.com/faizmokh/solat/releases/download/v#{version}/Solat-#{version}.zip"
   name "Solat"
@@ -11,4 +11,5 @@ cask "solat" do
   depends_on macos: :sequoia
 
   app "Solat.app"
+  binary "#{appdir}/Solat.app/Contents/MacOS/solat-cli", target: "solat"
 end
